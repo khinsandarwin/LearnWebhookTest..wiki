@@ -1,4 +1,4 @@
-Welcome to the LearnWebhookTest. wiki!
+Welcome to the LearnHook. wiki!
 Setup
 Using your web browser, sign in to your [GitHub account](https://www.github.com/).
 
